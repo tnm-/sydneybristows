@@ -32,11 +32,6 @@ function h() # [Generic] Help - list all custom aliases, functions and cheat she
 
 export PS1="\[\033[01;34m\][\t] $PS1"
 
-# set PATH so it includes go installation if it exists
-if [ -d "/usr/local/go/bin" ] ; then
-    PATH=$PATH:/usr/local/go/bin
-fi
-
 function tt() # [Generic] Set the title of the terminal window to <input>
 {
   if [[ -z "$ORIG" ]]; then

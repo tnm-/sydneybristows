@@ -2,14 +2,6 @@
 Network#
 '
 
-# vpn_on() {
-#    sudo openconnect -b --no-proxy --cafile=/home/<user>/certs/<rootca>.crt -u <user>@<company> -c ~/certs/<path>.crt -k ~/certs/<path>.key <server>
-# }
-
-vpn_off() {
-    sudo pkill -SIGINT openconnect
-}
-
 proxy_on() {
 	# proxy setup
 	proxy_value=10.*.*.*

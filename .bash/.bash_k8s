@@ -8,6 +8,8 @@ source <(kubectl completion bash)
 complete -o default -F __start_kubectl k
 
 alias kd='kubectl describe' # Short for K8s kubectl describe
+alias kcll='kubectl config get-contexts' # K8s list cluster contexts
+alias kcls='kubectl config use-context' # K8s set active cluster context
 alias kgy='kubectl get -o yaml' # Get K8s resources in yaml format (useful for Custom Resources)
 alias kgx='kubectl config get-contexts' # Get the list of configured K8s contexts
 alias kux='kubectl config use-context' # Set the default K8s context used by kubectl with <input>
